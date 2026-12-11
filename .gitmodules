@@ -5,6 +5,3 @@
 [submodule "natural"]
 	path = natural
 	url = https://github.com/hugogogo/natural
-[submodule "varband"]
-	path = varband
-	url = https://github.com/hugogogo/varband
